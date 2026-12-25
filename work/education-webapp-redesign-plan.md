@@ -30,10 +30,10 @@
 
 | 역할 | 상태 | 실제 지침 경로 | 읽은 시점 |
 | --- | --- | --- | --- |
-| `$impeccable` | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 2026-08-30 |
-| `$ui-ux-pro-max` | available | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 |
-| `$imagegen` | provided-by-Codex | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` | 2026-08-30 |
+| `$impeccable` | available | `~/.codex/skills/impeccable/SKILL.md` | 2026-08-30 |
+| `$ui-ux-pro-max` | available | `~/.codex/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 |
+| `$redesign-existing-projects` | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 |
+| `$imagegen` | provided-by-Codex | `~/.codex/skills/imagegen/SKILL.md` | 2026-08-30 |
 
 추가로 `$impeccable`의 `context.mjs`를 `src/app/App.tsx` 대상으로 실행했다. 현재 `PRODUCT.md`와 `DESIGN.md`는 없으며, 리디자인 전 제품 사실을 `PRODUCT.md`에 먼저 기록해야 한다는 결과를 확인했다.
 
